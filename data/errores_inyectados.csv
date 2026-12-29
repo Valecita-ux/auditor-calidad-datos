@@ -1,0 +1,331 @@
+linea_csv,indice_pandas,id_muestra,regla,tipo,detalle
+5,3,M-00004,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-27) posterior a fecha de corte (2026-12-29); original: 2026-01-03
+12,10,M-00010,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-00010
+28,26,M-00025,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-00025 (humedad_pct 0.3 vs 0.36)
+31,29,M-00028,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.64, humedad=0.31, sodio=84)"
+50,48,M-00047,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2025-12-31) anterior a fecha_muestreo (2026-01-05); original: 2026-01-05
+55,53,M-00051,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-00051
+61,59,M-00057,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-01-08) anterior a fecha_muestreo (2026-01-09); original: 2026-01-10
+68,66,M-00063,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-00063 (sodio_ppm 210 vs 180)
+95,93,M-00090,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-007)
+96,94,M-00091,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (-1.88) fuera de [0, 100]"
+113,111,M-00108,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.72, humedad=0.2, sodio=242)"
+126,124,M-00121,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-01-17)
+137,135,M-00131,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-00131 (sodio_ppm 296 vs 266)
+147,145,M-00140,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-00140 (pureza_pct 99.58 vs 99.66)
+170,168,M-00163,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (100.9) fuera de [0, 100]"
+179,177,M-00172,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.41, humedad=0.4, sodio=702)"
+191,189,M-00184,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-03) posterior a fecha de corte (2026-12-29) (error combinado)
+191,189,M-00184,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,Falso aprobado: registrado 'aprobado' pero pureza_pct=99.22 < 99.5 (error combinado)
+193,191,M-00186,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-143) negativo
+202,200,M-00195,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-01-25)
+210,208,M-00203,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (115.2) fuera de [0, 100]"
+217,215,M-00210,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-01-26)
+225,223,M-00218,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (100.46) fuera de [0, 100]"
+226,224,M-00219,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_muestreo (2027-01-08) y fecha_analisis (2027-01-08) posteriores a fecha de corte (2026-12-29)
+258,256,M-00251,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (error combinado)
+258,256,M-00251,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-01-28) anterior a fecha_muestreo (2026-01-30) (error combinado)
+267,265,M-00260,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.68)
+278,276,M-00271,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.67, humedad=0.22, sodio=388)"
+283,281,M-00276,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (103.54) fuera de [0, 100]"
+292,290,M-00285,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-02-07)
+307,305,M-00300,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-02-01) anterior a fecha_muestreo (2026-02-05); original: 2026-02-05
+312,310,M-00305,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (105.39) fuera de [0, 100]"
+319,317,M-00311,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-00311
+326,324,M-00318,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-02-06)
+327,325,M-00319,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-96) negativo
+329,327,M-00321,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (124.47) fuera de [0, 100]"
+337,335,M-00329,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-09) posterior a fecha de corte (2026-12-29); original: 2026-02-11
+355,353,M-00347,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.87, humedad=0.33, sodio=382)"
+360,358,M-00352,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-030)
+369,367,M-00361,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (error combinado)
+369,367,M-00361,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-02-11) anterior a fecha_muestreo (2026-02-13) (error combinado)
+409,407,M-00400,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-00400
+421,419,M-00412,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 250)
+445,443,M-00436,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (-0.1) fuera de [0, 100]"
+449,447,M-00439,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-00439 (humedad_pct 0.32 vs 0.27)
+454,452,M-00444,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.16, humedad=0.29, sodio=281)"
+463,461,M-00453,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.31, humedad=0.24, sodio=329)"
+469,467,M-00459,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-037)
+485,483,M-00475,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (-0.55) fuera de [0, 100]"
+486,484,M-00476,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.67)
+491,489,M-00481,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 166)
+500,498,M-00490,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.89, humedad=0.19, sodio=318)"
+502,500,M-00492,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (102.99) fuera de [0, 100]"
+516,514,M-00506,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 302)
+523,521,M-00513,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_muestreo (2027-01-07) y fecha_analisis (2027-01-07) posteriores a fecha de corte (2026-12-29)
+531,529,M-00521,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.59, humedad=0.29, sodio=325)"
+546,544,M-00536,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-02-28) anterior a fecha_muestreo (2026-03-05); original: 2026-03-05
+551,549,M-00540,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-00540
+557,555,M-00546,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.89)
+560,558,M-00548,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-00548 (humedad_pct 0.32 vs 0.38)
+571,569,M-00559,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-19) posterior a fecha de corte (2026-12-29); original: 2026-03-11
+593,591,M-00581,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-122) negativo
+599,597,M-00587,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (-0.45) fuera de [0, 100]"
+602,600,M-00590,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-03-13)
+623,621,M-00610,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-00610 (humedad_pct 0.66 vs 0.72)
+641,639,M-00628,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-74) negativo
+652,650,M-00639,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 332)
+668,666,M-00655,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-03-20)
+671,669,M-00658,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.79)
+676,674,M-00663,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-30) posterior a fecha de corte (2026-12-29); original: 2026-03-22
+683,681,M-00670,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.49, humedad=0.39, sodio=342)"
+703,701,M-00690,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.66, humedad=0.27, sodio=602)"
+727,725,M-00714,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-059)
+756,754,M-00743,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-02-08) posterior a fecha de corte (2026-12-29); original: 2026-03-30
+761,759,M-00747,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-00747 (humedad_pct 0.34 vs 0.4)
+768,766,M-00754,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (-1.45) fuera de [0, 100]"
+783,781,M-00769,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-02-09) posterior a fecha de corte (2026-12-29); original: 2026-04-01
+792,790,M-00778,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-04-01) anterior a fecha_muestreo (2026-04-04); original: 2026-04-04
+793,791,M-00779,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-04-05)
+795,793,M-00781,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-17) posterior a fecha de corte (2026-12-29); original: 2026-04-06
+803,801,M-00789,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.81, humedad=0.4, sodio=247)"
+852,850,M-00838,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-04-10) anterior a fecha_muestreo (2026-04-11); original: 2026-04-11
+859,857,M-00845,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (error combinado)
+859,857,M-00845,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-51) negativo (error combinado)
+871,869,M-00857,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.68)
+891,889,M-00877,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.82, humedad=0.41, sodio=330)"
+914,912,M-00900,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-04-18)
+918,916,M-00904,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-04-11) anterior a fecha_muestreo (2026-04-15); original: 2026-04-15
+952,950,M-00938,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-04-20) anterior a fecha_muestreo (2026-04-23); original: 2026-04-23
+953,951,M-00939,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-04-22) anterior a fecha_muestreo (2026-04-24); original: 2026-04-25
+975,973,M-00961,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-04-21) anterior a fecha_muestreo (2026-04-24); original: 2026-04-25
+997,995,M-00983,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.61)
+1001,999,M-00987,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-10) posterior a fecha de corte (2026-12-29) (error combinado)
+1001,999,M-00987,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,Falso aprobado: registrado 'aprobado' pero pureza_pct=99.22 < 99.5 (error combinado)
+1005,1003,M-00991,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-04-24) anterior a fecha_muestreo (2026-04-28); original: 2026-04-29
+1016,1014,M-01002,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.36)
+1019,1017,M-01005,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-04-27)
+1021,1019,M-01007,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.16)
+1044,1042,M-01030,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (-0.59) fuera de [0, 100]"
+1047,1045,M-01033,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_muestreo (2027-01-06) y fecha_analisis (2027-01-06) posteriores a fecha de corte (2026-12-29)
+1058,1056,M-01044,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 316)
+1071,1069,M-01057,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-088)
+1084,1082,M-01070,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.47, humedad=0.16, sodio=253)"
+1094,1092,M-01080,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.27)
+1099,1097,M-01085,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.75, humedad=0.25, sodio=228)"
+1123,1121,M-01109,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (100.37) fuera de [0, 100]"
+1130,1128,M-01116,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-05-13) anterior a fecha_muestreo (2026-05-14); original: 2026-05-16
+1135,1133,M-01121,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.6, humedad=0.31, sodio=355)"
+1151,1149,M-01137,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.24)
+1161,1159,M-01146,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-01146
+1165,1163,M-01150,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-02-01) posterior a fecha de corte (2026-12-29); original: 2026-05-17
+1172,1170,M-01157,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_muestreo (2027-02-04) y fecha_analisis (2027-02-06) posteriores a fecha de corte (2026-12-29)
+1184,1182,M-01169,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (100.78) fuera de [0, 100]"
+1188,1186,M-01172,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-01172
+1194,1192,M-01178,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.52, humedad=0.26, sodio=648)"
+1204,1202,M-01187,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-01187
+1218,1216,M-01201,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-33) negativo
+1268,1266,M-01251,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.83)
+1280,1278,M-01263,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (118.74) fuera de [0, 100]"
+1312,1310,M-01295,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.33, humedad=0.32, sodio=199)"
+1327,1325,M-01310,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.71)
+1344,1342,M-01327,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.7)
+1346,1344,M-01329,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.38)
+1351,1349,M-01334,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.64)
+1363,1361,M-01346,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.72)
+1385,1383,M-01368,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-06-05) anterior a fecha_muestreo (2026-06-10); original: 2026-06-10
+1390,1388,M-01373,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 385)
+1396,1394,M-01379,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (101.31) fuera de [0, 100]"
+1419,1417,M-01402,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.34, humedad=0.39, sodio=300)"
+1424,1422,M-01407,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.12, humedad=0.33, sodio=582)"
+1437,1435,M-01420,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-06-14) anterior a fecha_muestreo (2026-06-19); original: 2026-06-21
+1442,1440,M-01425,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-06-19)
+1448,1446,M-01431,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (error combinado)
+1448,1446,M-01431,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-06-18) anterior a fecha_muestreo (2026-06-20) (error combinado)
+1462,1460,M-01444,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-01444
+1465,1463,M-01447,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-122)
+1482,1480,M-01464,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-122)
+1486,1484,M-01468,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-06-23)
+1515,1513,M-01497,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-59) negativo
+1520,1518,M-01502,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-06-22) anterior a fecha_muestreo (2026-06-27); original: 2026-06-30
+1537,1535,M-01519,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-73) negativo
+1544,1542,M-01526,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.6)
+1545,1543,M-01527,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (104.38) fuera de [0, 100]"
+1546,1544,M-01528,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.65, humedad=0.35, sodio=244)"
+1552,1550,M-01534,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (100.8) fuera de [0, 100]"
+1554,1552,M-01535,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-01535
+1557,1555,M-01538,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-08) posterior a fecha de corte (2026-12-29); original: 2026-07-01
+1560,1558,M-01541,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.78, humedad=0.21, sodio=656)"
+1568,1566,M-01549,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.69, humedad=0.3, sodio=248)"
+1574,1572,M-01555,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.62, humedad=0.54, sodio=269)"
+1579,1577,M-01559,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-01559 (pureza_pct 99.68 vs 99.76)
+1594,1592,M-01574,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (128.32) fuera de [0, 100]"
+1613,1611,M-01593,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (error combinado)
+1613,1611,M-01593,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-07-03) anterior a fecha_muestreo (2026-07-05) (error combinado)
+1616,1614,M-01596,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-07-06) anterior a fecha_muestreo (2026-07-08); original: 2026-07-08
+1624,1622,M-01604,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-07-04) anterior a fecha_muestreo (2026-07-09); original: 2026-07-10
+1666,1664,M-01646,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.44, humedad=0.28, sodio=365)"
+1674,1672,M-01654,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-07-13) anterior a fecha_muestreo (2026-07-16); original: 2026-07-17
+1696,1694,M-01676,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-07-16)
+1698,1696,M-01678,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-13) posterior a fecha de corte (2026-12-29) (error combinado)
+1698,1696,M-01678,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,Falso aprobado: registrado 'aprobado' pero pureza_pct=99.22 < 99.5 (error combinado)
+1711,1709,M-01691,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 355)
+1727,1725,M-01707,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.69, humedad=0.17, sodio=203)"
+1734,1732,M-01714,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.48, humedad=0.39, sodio=349)"
+1737,1735,M-01716,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-01716
+1739,1737,M-01718,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-07-17) anterior a fecha_muestreo (2026-07-22); original: 2026-07-23
+1747,1745,M-01726,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-07-18) anterior a fecha_muestreo (2026-07-21); original: 2026-07-22
+1761,1759,M-01740,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-05) posterior a fecha de corte (2026-12-29); original: 2026-07-23
+1766,1764,M-01745,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.7, humedad=0.3, sodio=290)"
+1776,1774,M-01754,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-01754
+1785,1783,M-01763,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-146)
+1787,1785,M-01765,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.24)
+1796,1794,M-01774,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (error combinado)
+1796,1794,M-01774,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-57) negativo (error combinado)
+1799,1797,M-01777,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.21, humedad=0.42, sodio=309)"
+1800,1798,M-01778,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.55)
+1807,1805,M-01785,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_muestreo (2027-02-02) y fecha_analisis (2027-02-03) posteriores a fecha de corte (2026-12-29)
+1809,1807,M-01787,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-07-29) anterior a fecha_muestreo (2026-08-01); original: 2026-08-01
+1812,1810,M-01790,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.71, humedad=0.81, sodio=272)"
+1817,1815,M-01795,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-148)
+1829,1827,M-01807,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-22) posterior a fecha de corte (2026-12-29); original: 2026-08-04
+1857,1855,M-01834,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-01834 (pureza_pct 99.5 vs 99.43)
+1885,1883,M-01861,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-01861 (pureza_pct 99.52 vs 99.6)
+1886,1884,M-01862,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.76, humedad=0.2, sodio=307)"
+1887,1885,M-01863,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-34) negativo
+1902,1900,M-01877,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-01877
+1912,1910,M-01887,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (102.71) fuera de [0, 100]"
+1923,1921,M-01898,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-08-13)
+1935,1933,M-01910,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-158)
+1945,1943,M-01920,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.65, humedad=0.82, sodio=335)"
+1952,1950,M-01927,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.74, humedad=0.14, sodio=298)"
+1973,1971,M-01948,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (122.4) fuera de [0, 100]"
+1975,1973,M-01950,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-161)
+1993,1991,M-01968,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.71, humedad=0.73, sodio=292)"
+1998,1996,M-01972,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-01972
+2007,2005,M-01981,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (-0.4) fuera de [0, 100]"
+2012,2010,M-01986,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-165)
+2017,2015,M-01991,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-08-23)
+2029,2027,M-02003,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-08-22) anterior a fecha_muestreo (2026-08-26); original: 2026-08-27
+2031,2029,M-02005,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.51, humedad=0.83, sodio=193)"
+2046,2044,M-02020,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-08-25)
+2060,2058,M-02034,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.62, humedad=0.28, sodio=256)"
+2064,2062,M-02038,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 321)
+2068,2066,M-02041,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02041
+2092,2090,M-02065,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-08-29) anterior a fecha_muestreo (2026-09-01); original: 2026-09-03
+2094,2092,M-02067,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 287)
+2098,2096,M-02071,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.83, humedad=0.29, sodio=363)"
+2101,2099,M-02074,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-08-27) anterior a fecha_muestreo (2026-09-01); original: 2026-09-01
+2117,2115,M-02090,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-173)
+2127,2125,M-02100,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-16) posterior a fecha de corte (2026-12-29); original: 2026-09-04
+2153,2151,M-02126,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-15) posterior a fecha de corte (2026-12-29); original: 2026-09-06
+2154,2152,M-02127,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-177)
+2156,2154,M-02129,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-02-09) posterior a fecha de corte (2026-12-29); original: 2026-09-09
+2157,2155,M-02130,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-09-06)
+2173,2171,M-02145,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-02145 (sodio_ppm 229 vs 199)
+2180,2178,M-02152,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-09-14)
+2189,2187,M-02161,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (101.65) fuera de [0, 100]"
+2194,2192,M-02166,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-09-09) anterior a fecha_muestreo (2026-09-14); original: 2026-09-15
+2195,2193,M-02167,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.34)
+2204,2202,M-02175,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02175
+2215,2213,M-02186,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (-4.05) fuera de [0, 100]"
+2217,2215,M-02188,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (102.64) fuera de [0, 100]"
+2222,2220,M-02192,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02192
+2253,2251,M-02222,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02222
+2254,2252,M-02223,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-09-19)
+2260,2258,M-02228,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-02228 (humedad_pct 0.28 vs 0.34)
+2274,2272,M-02241,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-02241 (pureza_pct 99.51 vs 99.44)
+2284,2282,M-02251,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (-0.38) fuera de [0, 100]"
+2286,2284,M-02253,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (error combinado)
+2286,2284,M-02253,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-87) negativo (error combinado)
+2295,2293,M-02262,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-09-28)
+2299,2297,M-02266,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.35)
+2306,2304,M-02273,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-09-21) anterior a fecha_muestreo (2026-09-25); original: 2026-09-25
+2315,2313,M-02282,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.67)
+2317,2315,M-02284,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (-0.65) fuera de [0, 100]"
+2327,2325,M-02294,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.28)
+2335,2333,M-02302,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.67, humedad=0.36, sodio=346)"
+2343,2341,M-02309,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-02309 (pureza_pct 99.75 vs 99.68)
+2359,2357,M-02325,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.53, humedad=0.28, sodio=515)"
+2366,2364,M-02332,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.28)
+2372,2370,M-02338,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-10-04)
+2383,2381,M-02349,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-09-29) anterior a fecha_muestreo (2026-10-02); original: 2026-10-03
+2410,2408,M-02376,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-02-12) posterior a fecha de corte (2026-12-29); original: 2026-10-07
+2413,2411,M-02379,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (valor original: 99.18)
+2419,2417,M-02385,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.14, humedad=0.4, sodio=559)"
+2424,2422,M-02390,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-10-06) anterior a fecha_muestreo (2026-10-10); original: 2026-10-10
+2433,2431,M-02398,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-02398 (pureza_pct 99.69 vs 99.62)
+2434,2432,M-02399,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-13) posterior a fecha de corte (2026-12-29); original: 2026-10-09
+2462,2460,M-02427,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.39, humedad=0.22, sodio=467)"
+2465,2463,M-02430,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-10-15)
+2466,2464,M-02431,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-10-13) anterior a fecha_muestreo (2026-10-15); original: 2026-10-16
+2482,2480,M-02447,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (103.17) fuera de [0, 100]"
+2491,2489,M-02456,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.69, humedad=0.29, sodio=232)"
+2501,2499,M-02465,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-02465 (sodio_ppm 331 vs 301)
+2503,2501,M-02467,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-10-14) anterior a fecha_muestreo (2026-10-17); original: 2026-10-18
+2511,2509,M-02475,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-10-18)
+2513,2511,M-02476,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02476
+2520,2518,M-02483,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-28) posterior a fecha de corte (2026-12-29); original: 2026-10-21
+2532,2530,M-02494,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-02494 (humedad_pct 0.33 vs 0.28)
+2534,2532,M-02496,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (109.61) fuera de [0, 100]"
+2536,2534,M-02498,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-206)
+2550,2548,M-02511,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-02511 (pureza_pct 99.69 vs 99.77)
+2563,2561,M-02524,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-03) posterior a fecha de corte (2026-12-29) (error combinado)
+2563,2561,M-02524,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,Falso aprobado: registrado 'aprobado' pero pureza_pct=99.22 < 99.5 (error combinado)
+2581,2579,M-02542,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.74, humedad=0.28, sodio=329)"
+2592,2590,M-02553,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.55, humedad=0.4, sodio=683)"
+2603,2601,M-02563,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02563
+2608,2606,M-02568,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.51, humedad=0.57, sodio=667)"
+2619,2617,M-02579,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.45, humedad=0.26, sodio=668)"
+2622,2620,M-02582,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.68, humedad=0.35, sodio=626)"
+2627,2625,M-02587,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-11) posterior a fecha de corte (2026-12-29); original: 2026-11-01
+2629,2627,M-02589,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.42, humedad=0.28, sodio=487)"
+2634,2632,M-02594,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (error combinado)
+2634,2632,M-02594,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-50) negativo (error combinado)
+2641,2639,M-02601,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_muestreo (2027-01-29) y fecha_analisis (2027-01-29) posteriores a fecha de corte (2026-12-29)
+2651,2649,M-02611,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 187)
+2664,2662,M-02624,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-11-03)
+2665,2663,M-02625,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_muestreo (2027-01-09) y fecha_analisis (2027-01-10) posteriores a fecha de corte (2026-12-29)
+2671,2669,M-02631,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-11-09)
+2673,2671,M-02633,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-97) negativo
+2676,2674,M-02635,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02635
+2677,2675,M-02636,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 598)
+2679,2677,M-02638,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.6, humedad=0.35, sodio=555)"
+2682,2680,M-02641,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-11-03) anterior a fecha_muestreo (2026-11-06); original: 2026-11-06
+2693,2691,M-02652,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.63, humedad=0.83, sodio=258)"
+2695,2693,M-02654,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.46)
+2710,2708,M-02669,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-11-08) anterior a fecha_muestreo (2026-11-09); original: 2026-11-09
+2721,2719,M-02680,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.33, humedad=0.22, sodio=390)"
+2723,2721,M-02682,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-11-13)
+2726,2724,M-02685,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (valor original: L-2026-221)
+2728,2726,M-02687,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.26, humedad=0.23, sodio=461)"
+2737,2735,M-02696,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-11-12)
+2749,2747,M-02708,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (-2.58) fuera de [0, 100]"
+2758,2756,M-02716,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado con conflicto de M-02716 (sodio_ppm 333 vs 303)
+2767,2765,M-02724,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02724
+2781,2779,M-02738,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_muestreo' vacío (valor original: 2026-11-19)
+2796,2794,M-02753,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-82) negativo
+2799,2797,M-02756,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (-1.05) fuera de [0, 100]"
+2803,2801,M-02760,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.67, humedad=0.36, sodio=392)"
+2825,2823,M-02782,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-11-23) anterior a fecha_muestreo (2026-11-25); original: 2026-11-26
+2841,2839,M-02798,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'lote' vacío (error combinado)
+2841,2839,M-02798,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-11-22) anterior a fecha_muestreo (2026-11-24) (error combinado)
+2849,2847,M-02806,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'sodio_ppm' vacío (valor original: 433)
+2855,2853,M-02812,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (101.71) fuera de [0, 100]"
+2873,2871,M-02830,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.19)
+2874,2872,M-02831,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'pureza_pct' vacío (error combinado)
+2874,2872,M-02831,R4_RANGO_INVALIDO,ERROR_DE_DATOS,sodio_ppm (-16) negativo (error combinado)
+2875,2873,M-02832,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-11-24) anterior a fecha_muestreo (2026-11-29); original: 2026-11-29
+2890,2888,M-02846,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02846
+2899,2897,M-02855,R3_FECHA_FUTURA,ERROR_DE_DATOS,fecha_analisis (2027-01-11) posterior a fecha de corte (2026-12-29) (error combinado)
+2899,2897,M-02855,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,Falso aprobado: registrado 'aprobado' pero pureza_pct=99.22 < 99.5 (error combinado)
+2908,2906,M-02864,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-11-26) anterior a fecha_muestreo (2026-12-01); original: 2026-12-02
+2914,2912,M-02870,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'humedad_pct' vacío (valor original: 0.25)
+2929,2927,M-02885,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-12-01) anterior a fecha_muestreo (2026-12-05); original: 2026-12-06
+2953,2951,M-02909,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.48, humedad=0.29, sodio=292)"
+2955,2953,M-02911,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-12-02) anterior a fecha_muestreo (2026-12-07); original: 2026-12-09
+2964,2962,M-02920,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-12-04) anterior a fecha_muestreo (2026-12-09); original: 2026-12-09
+2971,2969,M-02927,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-12-08) anterior a fecha_muestreo (2026-12-10); original: 2026-12-10
+2972,2970,M-02928,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.68, humedad=0.77, sodio=314)"
+2973,2971,M-02929,R2_FALTANTE_OBLIGATORIO,ERROR_DE_DATOS,Campo obligatorio 'fecha_analisis' vacío (valor original: 2026-12-12)
+2974,2972,M-02930,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.53, humedad=0.2, sodio=384)"
+2984,2982,M-02940,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.47, humedad=0.24, sodio=384)"
+2992,2990,M-02947,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02947
+2998,2996,M-02953,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso aprobado: registrado 'aprobado' pero incumple especificación (pureza=99.4, humedad=0.31, sodio=464)"
+2999,2997,M-02954,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"pureza_pct (100.82) fuera de [0, 100]"
+3012,3010,M-02967,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.84, humedad=0.34, sodio=357)"
+3016,3014,M-02971,R6_ESTADO_INCONSISTENTE,ERROR_DE_DATOS,"Falso rechazo: registrado 'rechazado' pero cumple especificación (pureza=99.57, humedad=0.24, sodio=379)"
+3018,3016,M-02973,R4_RANGO_INVALIDO,ERROR_DE_DATOS,"humedad_pct (-0.29) fuera de [0, 100]"
+3020,3018,M-02975,R3_FECHA_ANALISIS_ANTERIOR,ERROR_DE_DATOS,fecha_analisis (2026-12-14) anterior a fecha_muestreo (2026-12-15); original: 2026-12-16
+3032,3030,M-02986,R1_ID_DUPLICADO,ERROR_DE_DATOS,Duplicado exacto de M-02986
